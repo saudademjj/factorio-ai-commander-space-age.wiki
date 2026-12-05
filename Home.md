@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/saudademjj/factorio-ai-commander-space-age/main/docs/assets/banner.svg" alt="Factorio AI Commander" width="100%" /></p>
+
 **Factorio AI Commander** is an AI engineer teammate for *Factorio 2.1* and *Space Age*. Type what you want in chat,
 for example `@ai build 0.5/s green science`, and it reads the map, works out the ratios, picks a site, lays out the
 production lines and builds them with its own character. No cheats are needed, and achievements stay enabled.
