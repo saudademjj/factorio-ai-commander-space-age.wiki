@@ -1,0 +1,1 @@
+[Repository](https://github.com/saudademjj/factorio-ai-commander-space-age) · [Releases](https://github.com/saudademjj/factorio-ai-commander-space-age/releases) · [Issues](https://github.com/saudademjj/factorio-ai-commander-space-age/issues) · MIT licence · *Factorio* is a trademark of Wube Software Ltd. This project is not affiliated with Wube Software.
